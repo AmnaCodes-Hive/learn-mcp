@@ -2,7 +2,7 @@
 
 Live server: none yet (step 00 deploys nothing; my first live /mcp URL comes in step 01)
 Route: Semester edition
-Hours: in class 2 hrs · at home 5 to 6 hrs · total 8 hrs
+Hours: in class ___ · at home ___ · total ___
 
 ## My tools
 
@@ -37,6 +37,9 @@ Step 00 has no practice questions.
 
 ## Reflection
 
-- What I learned: i learn how to fork a rep commit and push than i learn typescript a liitle bit about secrets hiding in .dev.vars, about cloudfare, about git  
-- What was hard, and how I got past it: understanding typescript is a little hard for me, so i try to learn each line to understand properly
-- What I will learn next on my own: firstly typescript and than cloudfare 
+- What I learned:
+i learn how to fork a rep commit and push than i learn typescript a liitle bit about secrets hiding in .dev.vars, about cloudfare, about git  
+- What was hard, and how I got past it:
+understanding typescript is a little hard for me, so i try to learn each line to understand properly
+- What I will learn next on my own:
+firstly typescript and than cloudfare 
