@@ -2,11 +2,7 @@
 
 Live server: none yet (step 00 deploys nothing; my first live /mcp URL comes in step 01)
 Route: Semester edition
-<<<<<<< HEAD
 Hours: in class 3hrs · at home 5 to 6 hrs · total 7 to 8 hrs
-=======
-Hours: in class ___ · at home ___ · total ___
->>>>>>> parent of 198413f (step-00-done)
 
 ## My tools
 
